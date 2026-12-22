@@ -1,5 +1,17 @@
-node_modules/
-dist/
+# node_modules/
+# dist/
+# .env
+# .env.local
+# .DS_Store
+# Python virtual environment
+backend/venv/
+
+# Uploaded and generated images
+backend/uploads/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables
 .env
-.env.local
-.DS_Store
